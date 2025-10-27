@@ -1,0 +1,7 @@
+print("10th marksheet")
+print("my tamil mark is:99")
+print("my english mark is: 70")
+print("my maths mark is:80")
+print("my science mark is:70")
+print("my social mark is:79")
+print("total:398")

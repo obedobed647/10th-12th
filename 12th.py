@@ -1,0 +1,8 @@
+print("12th mark sheet")
+print("my Tamil mark is:90")
+print("my English mark is:80")
+print("my Accounts mark is:70")
+print("my Economics mark is:80")
+print("my commerce mark is:60")
+print("my Financial mark is:79")
+print("total:459")
